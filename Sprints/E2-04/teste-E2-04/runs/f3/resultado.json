@@ -1,0 +1,34 @@
+{
+ "catalogo_logo_apos": [
+  [
+   1,
+   30,
+   [
+    "D",
+    "A",
+    "C"
+   ],
+   "DURAVEL"
+  ]
+ ],
+ "D_tem_ficheiros": [],
+ "D_vivo": false,
+ "menor_copias_reais": 2,
+ "morta": [
+  [
+   1796337038.926,
+   "D SUSPEITA -> MORTA"
+  ]
+ ],
+ "morta_s": 13.6,
+ "reparacao": [
+  "e0381a0b7aa164dad992517fd00f8ef3407248b5d72fc9dc6474fc8f93c7873f;selados;B"
+ ],
+ "reparacao_s": 18.2,
+ "copias_final": [
+  0,
+  1,
+  0
+ ],
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/f3/lider — 30 registos (LSN 1-30)\nregistos.log final: 30 registos (LSN 1-30)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\ne0381a0b7aa1 LSN 1-30  de facto [A, B, C]  catálogo [A, B, C, D]  ≠\nchunks no catálogo: 1 — < R: 0 · = R: 1 · > R: 0 · catálogo ≠ réplicas: 1 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA            4112 B /    8000000 B    0.05 %  rejeições QUOTA: 0\nB            4112 B /    8000000 B    0.05 %  rejeições QUOTA: 0\nC            4112 B /    8000000 B    0.05 %  rejeições QUOTA: 0\nD               0 B /   30000000 B    0.00 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 0.02 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 25 · textos procurados (> 8 caracteres): 20 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n"
+}

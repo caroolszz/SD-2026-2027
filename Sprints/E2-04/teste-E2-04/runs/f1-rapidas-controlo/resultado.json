@@ -1,0 +1,100 @@
+{
+ "quota_rejeicoes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0
+ },
+ "stores_enviados": 8,
+ "acks": 8,
+ "rondas": [
+  "67e5417a3ec074f017c340996d1b8fec68342d37c23c9998f40e9064c4c4ee9f 1 escolhidas=[B, A, D]",
+  "37b66129964f805ee75981662c50755153a8cbfc6dd8b7960bd6305a6e0029cb 1 escolhidas=[B, D, C]",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 1 escolhidas=[A, C]",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 1 escolhidas=[]",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 1 escolhidas=[]",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 1 escolhidas=[]",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 2 escolhidas=[]",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 2 escolhidas=[]",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 2 escolhidas=[]",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 2 escolhidas=[]",
+  "914a67a2692a2f8782618a9ebc6d510059d6e57ab095daa3fb190947332042eb 1 escolhidas=[]",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 3 escolhidas=[]",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 3 escolhidas=[]",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 3 escolhidas=[]",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 3 escolhidas=[]",
+  "914a67a2692a2f8782618a9ebc6d510059d6e57ab095daa3fb190947332042eb 2 escolhidas=[]",
+  "914a67a2692a2f8782618a9ebc6d510059d6e57ab095daa3fb190947332042eb 3 escolhidas=[]"
+ ],
+ "subreplicado": [
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 2/3",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 0/3",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 0/3",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 0/3",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 2/3",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 0/3",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 0/3",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 0/3",
+  "914a67a2692a2f8782618a9ebc6d510059d6e57ab095daa3fb190947332042eb 0/3",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 2/3",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 0/3",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 0/3",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 0/3",
+  "914a67a2692a2f8782618a9ebc6d510059d6e57ab095daa3fb190947332042eb 0/3",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 2/3 (fim, 3 rondas)",
+  "745dd1a4e9782733055ec6030c85fa086c07feb1b13b7a7002300fa6c1ab4e6e 2/3",
+  "30d420b573c892f6b2bdcb8f633460cec664c334a35c640c1d6d09813c724b48 0/3 (fim, 3 rondas)",
+  "eea24bb9b365eb1dc4bc0cd91cb0dbcbbe437280a33a3f08ad46d9cd0352040b 0/3 (fim, 3 rondas)",
+  "3bd779bd39fff81280906767fcf2ff0ef27e5761e0c6166c24fd864929d38c33 0/3 (fim, 3 rondas)",
+  "914a67a2692a2f8782618a9ebc6d510059d6e57ab095daa3fb190947332042eb 0/3"
+ ],
+ "catalogo": [
+  [
+   1,
+   30,
+   [
+    "A",
+    "B",
+    "D"
+   ]
+  ],
+  [
+   31,
+   60,
+   [
+    "D",
+    "B",
+    "C"
+   ]
+  ],
+  [
+   61,
+   90,
+   [
+    "C",
+    "A"
+   ]
+  ],
+  [
+   91,
+   120,
+   []
+  ],
+  [
+   121,
+   150,
+   []
+  ],
+  [
+   151,
+   180,
+   []
+  ],
+  [
+   181,
+   200,
+   []
+  ]
+ ],
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/f1-controlo/lider — 200 registos (LSN 1-200)\nregistos.log final: 200 registos (LSN 1-200)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\n67e5417a3ec0 LSN 1-30  de facto [A, B, D]  catálogo [A, B, D]\n37b66129964f LSN 31-60  de facto [B, C, D]  catálogo [B, C, D]\n745dd1a4e978 LSN 61-90  de facto [A, C]  catálogo [A, C]\n30d420b573c8 LSN 91-120  de facto []  catálogo []\neea24bb9b365 LSN 121-150  de facto []  catálogo []\n3bd779bd39ff LSN 151-180  de facto []  catálogo []\n914a67a2692a LSN 181-200  de facto []  catálogo []\ncópias com hash errado (não contam como cópias): 0\nchunks no catálogo: 7 — < R: 5 · = R: 2 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA           40992 B /      50000 B   81.98 %  rejeições QUOTA: 0\nB           40992 B /      50000 B   81.98 %  rejeições QUOTA: 0\nC           40992 B /      50000 B   81.98 %  rejeições QUOTA: 0\nD           40992 B /      50000 B   81.98 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 0.00 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 36 · textos procurados (> 8 caracteres): 201 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n"
+}

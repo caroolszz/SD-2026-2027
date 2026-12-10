@@ -1,0 +1,35 @@
+== 1. Durabilidade ==
+referência: /home/claude/work3/teste/runs/11b-a2/lider — 800 registos (LSN 1-800)
+registos.log final: 800 registos (LSN 1-800)
+em falta — nunca selados: 0 
+em falta — selados sem DURAVEL: 0 
+em falta — DURÁVEIS (não deviam existir): 0 
+
+== 2. Replicação final (R=3) ==
+b4de9a605332 LSN 1-98  de facto [B, C, D]  catálogo [B, C, D]
+21af97927ac0 LSN 99-196  de facto [A, C, D]  catálogo [A, C, D]
+95eacac33309 LSN 197-294  de facto [B, C, D]  catálogo [B, C, D]
+12e995c4ff4b LSN 295-392  de facto [A, B, C]  catálogo [A, B, C]
+b77225b00033 LSN 393-400  de facto [B, C, D]  catálogo [B, C, D]
+d4f558b9b541 LSN 401-498  de facto [C, D]  catálogo [C, D]
+28d5e3c1980e LSN 499-596  de facto [D]  catálogo [D]
+0d0e4d5b855d LSN 597-695  de facto [D]  catálogo [D]
+8d474695e307 LSN 696-794  de facto [D]  catálogo [D]
+604f4d3bda74 LSN 795-800  de facto [A, C, D]  catálogo [A, C, D]
+chunks no catálogo: 10 — < R: 4 · = R: 6 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0
+
+== 3. Ocupação ==
+A          118832 B /     200000 B   59.42 %  rejeições QUOTA: 0
+B          180288 B /     300000 B   60.10 %  rejeições QUOTA: 0
+C          299120 B /     400000 B   74.78 %  rejeições QUOTA: 0
+D          413840 B /     500000 B   82.77 %  rejeições QUOTA: 0
+desvio-padrão das percentagens: 9.92 pontos
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+ficheiros analisados: 66 · textos procurados (> 8 caracteres): 802 · ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+nenhum evento INTEGRIDADE nem POSSE_FALHOU

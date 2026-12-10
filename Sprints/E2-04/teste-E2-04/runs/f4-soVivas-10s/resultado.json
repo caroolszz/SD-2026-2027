@@ -1,0 +1,43 @@
+{
+ "paragem_s": 10,
+ "estados_B": [
+  [
+   5.0,
+   "B VIVA -> SUSPEITA"
+  ],
+  [
+   9.0,
+   "B SUSPEITA -> MORTA"
+  ],
+  [
+   10.0,
+   "B MORTA -> VIVA"
+  ]
+ ],
+ "reparacoes_durante": 2,
+ "reparacoes": [
+  [
+   5.6,
+   "dea074626918…;selados;D"
+  ],
+  [
+   5.6,
+   "545c3e1d3475…;selados;C"
+  ]
+ ],
+ "excesso_removido": [
+  [
+   10.7,
+   "dea074626918…;A;excesso"
+  ],
+  [
+   10.7,
+   "545c3e1d3475…;C;excesso"
+  ]
+ ],
+ "copias_final": [
+  0,
+  3,
+  0
+ ]
+}

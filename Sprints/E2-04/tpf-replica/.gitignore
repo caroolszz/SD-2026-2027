@@ -1,0 +1,10 @@
+# Build
+target/
+
+# IDEs
+.idea/
+*.iml
+
+# Dados da réplica (gerados em execução: chaves Ed25519 e chunks cifrados)
+dados-*/
+eventos-*.txt

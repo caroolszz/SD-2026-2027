@@ -1,0 +1,59 @@
+{
+ "chunks": 10,
+ "adulterados": {
+  "B": [
+   "15198a3d16d0"
+  ],
+  "C": [
+   "15198a3d16d0",
+   "21e298773633"
+  ],
+  "D": [
+   "21e298773633",
+   "3461bcb0e1b1",
+   "4bad862c6651"
+  ]
+ },
+ "recuperado": [
+  "1;1200;1200"
+ ],
+ "integridade": [],
+ "inventario": [
+  "D 6 chunks, acrescentadas=0 em falta na réplica=3 desconhecidos=0",
+  "B 6 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0",
+  "C 9 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0",
+  "A 6 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0"
+ ],
+ "erros": [],
+ "posse_falhou": [
+  [
+   56.0,
+   "21e298773633…;C;resposta errada"
+  ]
+ ],
+ "posse_ok": 27,
+ "reparacao": [
+  [
+   25.9,
+   "3461bcb0e1b1…;selados;D"
+  ],
+  [
+   25.9,
+   "21e298773633…;selados;D"
+  ],
+  [
+   25.9,
+   "4bad862c6651…;selados;D"
+  ],
+  [
+   61.0,
+   "21e298773633…;selados;C"
+  ]
+ ],
+ "copias": [
+  0,
+  10,
+  0
+ ],
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11f/lider-referencia — 1200 registos (LSN 1-1200)\nregistos.log final: 1200 registos (LSN 1-1200)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\n3461bcb0e1b1 LSN 1-120  de facto [A, C, D]  catálogo [A, C, D]\n21e298773633 LSN 121-240  de facto [A, C, D]  catálogo [A, C, D]\n4bad862c6651 LSN 241-360  de facto [B, C, D]  catálogo [B, C, D]\nf4a5ca2ccd5d LSN 361-480  de facto [B, C, D]  catálogo [B, C, D]\nfda1b7e1336f LSN 481-600  de facto [A, B, D]  catálogo [A, B, D]\nde3971ee5dab LSN 601-720  de facto [A, C, D]  catálogo [A, C, D]\n5fae6135ed18 LSN 721-840  de facto [B, C, D]  catálogo [B, C, D]\n9c717c7070f0 LSN 841-960  de facto [B, C, D]  catálogo [B, C, D]\n15198a3d16d0 LSN 961-1080  de facto [A]  catálogo [A, B, C]  ≠  hash errado em [B, C]\nafd8f6fca62f LSN 1081-1200  de facto [A, C, D]  catálogo [A, C, D]\ncópias com hash errado (não contam como cópias): 2\nchunks no catálogo: 10 — < R: 1 · = R: 9 · > R: 0 · catálogo ≠ réplicas: 1 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA          417888 B /    8000000 B    5.22 %  rejeições QUOTA: 0\nB          417888 B /    8000000 B    5.22 %  rejeições QUOTA: 0\nC          626832 B /    8000000 B    7.84 %  rejeições QUOTA: 0\nD          626832 B /    8000000 B    7.84 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 1.31 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 80 · textos procurados (> 8 caracteres): 1402 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nC: INTEGRIDADE 0 · POSSE_FALHOU 1\n"
+}

@@ -1,0 +1,9 @@
+{
+ "chunks": 3,
+ "nonces": [
+  "AAAAAAAAAAAAAAAA"
+ ],
+ "salts_distintos": 3,
+ "xor_dos_dois_textos_cifrados_parece_texto": 0.369,
+ "recuperar": "RECUPERADOS 300 chunks={8ca221482b3c4438de0df09254f2666332002d31d3c5175d6643f9f0d9c47676=D, 87189cc85616907b11a2bbea7978efcd8f89efe69836e446b70c16c309a36416=D, 78ed843a19f4e9643b4218178bed3fbc6f65399f4f5ced7f8e412bd76749dc9d=D} integridade=[] emFalta=[]"
+}
