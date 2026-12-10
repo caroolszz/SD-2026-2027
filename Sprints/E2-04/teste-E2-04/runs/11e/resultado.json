@@ -1,0 +1,35 @@
+{
+ "registos_aceites": 147,
+ "aberto_no_kill": [
+  101,
+  147
+ ],
+ "selados_sem_duravel_no_kill": [],
+ "recuperacao_s": 15.7,
+ "manifestos": [
+  "C;v2;autentica",
+  "A;v2;autentica",
+  "B;v2;autentica",
+  "D;v2;autentica"
+ ],
+ "escolhido": [
+  "v2;C;2 chunks"
+ ],
+ "recuperado": [
+  "1;100;100"
+ ],
+ "erros": [],
+ "removido": [],
+ "copias": [
+  0,
+  2,
+  0
+ ],
+ "proximo": "Registado com LSN 101",
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11e/lider-referencia — 147 registos (LSN 1-147)\nregistos.log final: 101 registos (LSN 1-101)\nem falta — nunca selados: 47 (LSN 101-147)\nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\n2f9ae075e2bc LSN 1-50  de facto [A, C, D]  catálogo [A, C, D]\n16a9852f9ffb LSN 51-100  de facto [A, C, D]  catálogo [A, C, D]\nchunks no catálogo: 2 — < R: 0 · = R: 2 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA           57376 B /    8000000 B    0.72 %  rejeições QUOTA: 0\nB               0 B /    8000000 B    0.00 %  rejeições QUOTA: 0\nC           57376 B /    8000000 B    0.72 %  rejeições QUOTA: 0\nD           57376 B /    8000000 B    0.72 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 0.31 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 32 · textos procurados (> 8 caracteres): 150 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n",
+ "perdidos": {
+  "nunca_selados": 47,
+  "selados_sem_duravel": 0,
+  "duraveis": 0
+ }
+}

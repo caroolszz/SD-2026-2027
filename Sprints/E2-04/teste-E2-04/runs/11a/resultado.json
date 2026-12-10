@@ -1,0 +1,56 @@
+{
+ "catalogo_antes": [
+  [
+   1,
+   90,
+   [
+    "A",
+    "C",
+    "B"
+   ]
+  ]
+ ],
+ "manifesto_em_A_ao_falhar": 1,
+ "reparacao": [
+  "753f692f3983c7bfa4e74099b72b3bdee58e3de43987420e8a7c76ad41ac639f;selados;D"
+ ],
+ "t_reparacao_s": 10.87,
+ "manifestos_publicados": [
+  "1;1 chunks -> [A, B, C, D]",
+  "2;1 chunks -> [B, C, D]"
+ ],
+ "ficheiros_lider_apos_apagar": [
+  "master.key",
+  "replicas.txt"
+ ],
+ "recuperacao_s": 15.8,
+ "manifestos_recebidos": [
+  "C;v2;autentica",
+  "A;v1;autentica",
+  "B;v2;autentica",
+  "D;v2;autentica"
+ ],
+ "manifesto_escolhido": [
+  "v2;C;1 chunks"
+ ],
+ "recuperado": [
+  "1;90;90"
+ ],
+ "inventario": [
+  "C 1 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0",
+  "D 1 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0",
+  "A 1 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0",
+  "B 1 chunks, acrescentadas=0 em falta na réplica=0 desconhecidos=0"
+ ],
+ "regresso": [],
+ "excesso": [
+  "753f692f3983c7bfa4e74099b72b3bdee58e3de43987420e8a7c76ad41ac639f;4/3"
+ ],
+ "removido": [
+  "753f692f3983c7bfa4e74099b72b3bdee58e3de43987420e8a7c76ad41ac639f;A;excesso"
+ ],
+ "proximo_lsn": "Registado com LSN 91",
+ "erros": [],
+ "estado": "**Réplicas** (R=3, DURAVEL com ≥ 2 ACK)\n• `A` VIVA — 0.00 MB / 7.63 MB — 0 chunks\n• `B` VIVA — 0.01 MB / 7.63 MB — 1 chunks\n• `C` VIVA — 0.01 MB / 7.63 MB — 1 chunks\n• `D` VIVA — 0.01 MB / 7.63 MB — 1 chunks\n**Chunks**: 1 no catálogo — SELADO 0 · DURAVEL 1 · subreplicados 0\nCópias: < R 0 · = R 1 · > R 0 — reparações em curso 0 (última ronda: 0)\nManifesto: v3 — nas réplicas {A=3, B=3, C=3, D=3} · desafios por usar 5\nÚltimo LSN: 91",
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11a/lider-referencia — 95 registos (LSN 1-95)\nregistos.log final: 91 registos (LSN 1-91)\nem falta — nunca selados: 5 (LSN 91-95)\nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\n753f692f3983 LSN 1-90  de facto [B, C, D]  catálogo [B, C, D]\nchunks no catálogo: 1 — < R: 0 · = R: 1 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA               0 B /    8000000 B    0.00 %  rejeições QUOTA: 0\nB            8208 B /    8000000 B    0.10 %  rejeições QUOTA: 0\nC            8208 B /    8000000 B    0.10 %  rejeições QUOTA: 0\nD            8208 B /    8000000 B    0.10 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 0.04 pontos\n\n== 4. Reparações ==\nréplica A: falha 2026-12-03T22:27:00.830Z · MORTA 2026-12-03T22:27:10.064Z (+9234 ms) · 1.ª REPARACAO 2026-12-03T22:27:11.696Z (+10866 ms) · último ACK 2026-12-03T22:27:11.719Z (+10889 ms) · chunks reparados: 1\n\n== 5. Zero-knowledge ==\nficheiros analisados: 26 · textos procurados (> 8 caracteres): 97 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n"
+}

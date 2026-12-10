@@ -1,0 +1,20 @@
+{
+ "vitima": "B",
+ "chunks_da_vitima": 2,
+ "chunks": 6,
+ "subreplicado": 2,
+ "reparacoes": 2,
+ "convergiu_em": "2026-12-03T22:51:08.778Z",
+ "regresso": [
+  "B;2 chunks"
+ ],
+ "excesso_removido": 2,
+ "desconhecidos_removidos": 0,
+ "t_ate_excesso_removido_s": 5.1,
+ "copias_final": [
+  0,
+  6,
+  0
+ ],
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11c-3/lider — 300 registos (LSN 1-300)\nregistos.log final: 300 registos (LSN 1-300)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\nb884b40ed2c3 LSN 1-50  de facto [B, C, D]  catálogo [B, C, D]\n0292851d75ba LSN 51-100  de facto [A, C, D]  catálogo [A, C, D]\n40cf8e4b2296 LSN 101-150  de facto [A, B, D]  catálogo [A, B, D]\n7ed073b3def5 LSN 151-200  de facto [A, C, D]  catálogo [A, C, D]\nc9231cab14d1 LSN 201-250  de facto [A, C, D]  catálogo [A, C, D]\nea7b5c9f9dd9 LSN 251-300  de facto [A, C, D]  catálogo [A, C, D]\ncópias com hash errado (não contam como cópias): 0\nchunks no catálogo: 6 — < R: 0 · = R: 6 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA          143440 B /    8000000 B    1.79 %  rejeições QUOTA: 0\nB           57376 B /    8000000 B    0.72 %  rejeições QUOTA: 0\nC          143440 B /    8000000 B    1.79 %  rejeições QUOTA: 0\nD          172128 B /    8000000 B    2.15 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 0.54 pontos\n\n== 4. Reparações ==\nréplica B: falha 2026-12-03T22:50:47.415Z · MORTA 2026-12-03T22:50:56.237Z (+8822 ms) · 1.ª REPARACAO 2026-12-03T22:50:58.825Z (+11410 ms) · último ACK 2026-12-03T22:50:58.849Z (+11434 ms) · chunks reparados: 2\n\n== 5. Zero-knowledge ==\nficheiros analisados: 56 · textos procurados (> 8 caracteres): 301 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n"
+}

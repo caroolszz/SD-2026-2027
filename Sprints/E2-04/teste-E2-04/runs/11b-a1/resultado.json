@@ -1,0 +1,18 @@
+{
+ "rajadas": 2,
+ "subreplicado": [
+  "70dbeff53f52073d44e8d42919c10c43cd23eaa73cdd20af9af46b4ac75a28a1 2/3",
+  "70dbeff53f52073d44e8d42919c10c43cd23eaa73cdd20af9af46b4ac75a28a1 2/3",
+  "030ec3452feec835b35fdb0902e77fd9b0b90e2f1276d5073fbd843b6cca9274 2/3"
+ ],
+ "duraveis": 8,
+ "rejeicoes_quota": 0,
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11b-a1/lider — 800 registos (LSN 1-800)\nregistos.log final: 800 registos (LSN 1-800)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\nea763864dada LSN 1-98  de facto [A, B, C]  catálogo [A, B, C]\n9439ee230ace LSN 99-196  de facto [B, C, D]  catálogo [B, C, D]\n7869b8ff7126 LSN 197-294  de facto [A, B, D]  catálogo [A, B, D]\ne6c98bfe18f6 LSN 295-392  de facto [B, C, D]  catálogo [B, C, D]\ne50f3c2e67a4 LSN 393-400  de facto [A, C, D]  catálogo [A, C, D]\n70dbeff53f52 LSN 401-499  de facto [C, D]  catálogo [C, D]\n030ec3452fee LSN 500-598  de facto [C, D]  catálogo [C, D]\n5498cd043a06 LSN 599-696  de facto [D]  catálogo [D]\na7f794e5b49d LSN 697-794  de facto [D]  catálogo [D]\n7e01447e9893 LSN 795-800  de facto [A, C, D]  catálogo [A, C, D]\nchunks no catálogo: 10 — < R: 4 · = R: 6 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA          127040 B /     200000 B   63.52 %  rejeições QUOTA: 0\nB          229440 B /     300000 B   76.48 %  rejeições QUOTA: 0\nC          299120 B /     400000 B   74.78 %  rejeições QUOTA: 0\nD          413840 B /     500000 B   82.77 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 6.94 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 68 · textos procurados (> 8 caracteres): 802 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n",
+ "ocupacao": {
+  "A": 63.52,
+  "B": 76.48,
+  "C": 74.78,
+  "D": 82.77
+ },
+ "desvio": 6.94
+}

@@ -1,0 +1,36 @@
+== 1. Durabilidade ==
+referência: /home/claude/work3/teste/runs/11f/lider-referencia — 1200 registos (LSN 1-1200)
+registos.log final: 1200 registos (LSN 1-1200)
+em falta — nunca selados: 0 
+em falta — selados sem DURAVEL: 0 
+em falta — DURÁVEIS (não deviam existir): 0 
+
+== 2. Replicação final (R=3) ==
+3461bcb0e1b1 LSN 1-120  de facto [A, C, D]  catálogo [A, C, D]
+21e298773633 LSN 121-240  de facto [A, C, D]  catálogo [A, C, D]
+4bad862c6651 LSN 241-360  de facto [B, C, D]  catálogo [B, C, D]
+f4a5ca2ccd5d LSN 361-480  de facto [B, C, D]  catálogo [B, C, D]
+fda1b7e1336f LSN 481-600  de facto [A, B, D]  catálogo [A, B, D]
+de3971ee5dab LSN 601-720  de facto [A, C, D]  catálogo [A, C, D]
+5fae6135ed18 LSN 721-840  de facto [B, C, D]  catálogo [B, C, D]
+9c717c7070f0 LSN 841-960  de facto [B, C, D]  catálogo [B, C, D]
+15198a3d16d0 LSN 961-1080  de facto [A]  catálogo [A, B, C]  ≠  hash errado em [B, C]
+afd8f6fca62f LSN 1081-1200  de facto [A, C, D]  catálogo [A, C, D]
+cópias com hash errado (não contam como cópias): 2
+chunks no catálogo: 10 — < R: 1 · = R: 9 · > R: 0 · catálogo ≠ réplicas: 1 · chunks nas réplicas fora do catálogo: 0
+
+== 3. Ocupação ==
+A          417888 B /    8000000 B    5.22 %  rejeições QUOTA: 0
+B          417888 B /    8000000 B    5.22 %  rejeições QUOTA: 0
+C          626832 B /    8000000 B    7.84 %  rejeições QUOTA: 0
+D          626832 B /    8000000 B    7.84 %  rejeições QUOTA: 0
+desvio-padrão das percentagens: 1.31 pontos
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+ficheiros analisados: 80 · textos procurados (> 8 caracteres): 1402 · ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+C: INTEGRIDADE 0 · POSSE_FALHOU 1

@@ -1,0 +1,29 @@
+== 1. Durabilidade ==
+referência: /home/claude/work3/teste/runs/11e-var/lider-referencia — 168 registos (LSN 1-168)
+registos.log final: 120 registos (LSN 1-120)
+em falta — nunca selados: 49 (LSN 120-168)
+em falta — selados sem DURAVEL: 0 
+em falta — DURÁVEIS (não deviam existir): 0 
+
+== 2. Replicação final (R=3) ==
+a034de78090a LSN 1-20  de facto [A, B, D]  catálogo [A, B, D]
+f14fcf942856 LSN 21-69  de facto [A, C, D]  catálogo [A, C, D]
+cfb35d4fa7a3 LSN 70-119  de facto [B, C, D]  catálogo [B, C, D]
+cópias com hash errado (não contam como cópias): 0
+chunks no catálogo: 3 — < R: 0 · = R: 3 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0
+
+== 3. Ocupação ==
+A           32800 B /    8000000 B    0.41 %  rejeições QUOTA: 0
+B           32800 B /    8000000 B    0.41 %  rejeições QUOTA: 0
+C           57376 B /    8000000 B    0.72 %  rejeições QUOTA: 0
+D           61488 B /    8000000 B    0.77 %  rejeições QUOTA: 0
+desvio-padrão das percentagens: 0.17 pontos
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+ficheiros analisados: 38 · textos procurados (> 8 caracteres): 151 · ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+nenhum evento INTEGRIDADE nem POSSE_FALHOU

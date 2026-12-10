@@ -1,0 +1,25 @@
+{
+ "paragem_s": 10,
+ "estados_B": [
+  [
+   5.5,
+   "B VIVA -> SUSPEITA"
+  ],
+  [
+   9.5,
+   "B SUSPEITA -> MORTA"
+  ],
+  [
+   10.0,
+   "B MORTA -> VIVA"
+  ]
+ ],
+ "reparacoes_durante": 0,
+ "reparacoes": [],
+ "excesso_removido": [],
+ "copias_final": [
+  0,
+  3,
+  0
+ ]
+}

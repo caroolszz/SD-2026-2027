@@ -1,0 +1,32 @@
+== 1. Durabilidade ==
+referência: /home/claude/work3/teste/runs/11c-2/lider — 300 registos (LSN 1-300)
+registos.log final: 300 registos (LSN 1-300)
+em falta — nunca selados: 0 
+em falta — selados sem DURAVEL: 0 
+em falta — DURÁVEIS (não deviam existir): 0 
+
+== 2. Replicação final (R=3) ==
+cb9e6f05c5ba LSN 1-50  de facto [A, C, D]  catálogo [A, C, D]
+57af1569a3e2 LSN 51-100  de facto [A, B, D]  catálogo [A, B, D]
+baeb71118b20 LSN 101-150  de facto [A, B, C]  catálogo [A, B, C]
+5e3229bf6991 LSN 151-200  de facto [B, C, D]  catálogo [B, C, D]
+4aaaf9cd5db1 LSN 201-250  de facto [B, C, D]  catálogo [B, C, D]
+9508bf47203f LSN 251-300  de facto [B, C, D]  catálogo [B, C, D]
+cópias com hash errado (não contam como cópias): 0
+chunks no catálogo: 6 — < R: 0 · = R: 6 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0
+
+== 3. Ocupação ==
+A           86064 B /    8000000 B    1.08 %  rejeições QUOTA: 0
+B          143440 B /    8000000 B    1.79 %  rejeições QUOTA: 0
+C          143440 B /    8000000 B    1.79 %  rejeições QUOTA: 0
+D          143440 B /    8000000 B    1.79 %  rejeições QUOTA: 0
+desvio-padrão das percentagens: 0.31 pontos
+
+== 4. Reparações ==
+réplica A: falha 2026-12-03T22:49:50.050Z · MORTA 2026-12-03T22:49:58.430Z (+8380 ms) · 1.ª REPARACAO 2026-12-03T22:50:01.052Z (+11002 ms) · último ACK 2026-12-03T22:50:01.086Z (+11036 ms) · chunks reparados: 3
+
+== 5. Zero-knowledge ==
+ficheiros analisados: 56 · textos procurados (> 8 caracteres): 301 · ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+nenhum evento INTEGRIDADE nem POSSE_FALHOU

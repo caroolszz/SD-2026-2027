@@ -1,0 +1,99 @@
+{
+ "quota_rejeicoes": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0
+ },
+ "stores_enviados": 11,
+ "acks": 11,
+ "rondas": [
+  "3ffa18b14b48fc15c607e2c934854bbf39459a37b4ec1dd82d7da5f5066f1b64 1 escolhidas=[B, D, A]",
+  "ec897bcd7b2fd8a59d2275d2fe35520ee66834b5430c276362aefb5c912c5115 1 escolhidas=[A, B, C]",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 1 escolhidas=[C, D]",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 1 escolhidas=[]",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 1 escolhidas=[]",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 1 escolhidas=[]",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 2 escolhidas=[]",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 2 escolhidas=[]",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 2 escolhidas=[]",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 2 escolhidas=[]",
+  "a7a7e571592b6ab2adae0043dace675ecbc91dc1961ae6f8216a42ed9fde8dfd 1 escolhidas=[D, B, C]",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 3 escolhidas=[]",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 3 escolhidas=[]",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 3 escolhidas=[]",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 3 escolhidas=[]"
+ ],
+ "subreplicado": [
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 2/3",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 0/3",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 0/3",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 0/3",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 2/3",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 0/3",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 0/3",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 0/3",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 2/3",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 0/3",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 0/3",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 0/3",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 2/3 (fim, 3 rondas)",
+  "43b574927bfd6314f355598f7542018766306705166660d574b31a0bc7406473 2/3",
+  "661d3b43c2fbde1b8e7921ea894f50d49647d97fb744c526c4b04e5501406392 0/3 (fim, 3 rondas)",
+  "ce7387199f6c5e8a9edebaea6b9e0e4f963f057325b0c7580cfbd57151a0587a 0/3 (fim, 3 rondas)",
+  "cea0a4f945108956dac7e91250889eee676d5c911ecb43a0bc2313d4bbfcdd4b 0/3 (fim, 3 rondas)"
+ ],
+ "catalogo": [
+  [
+   1,
+   30,
+   [
+    "B",
+    "D",
+    "A"
+   ]
+  ],
+  [
+   31,
+   60,
+   [
+    "A",
+    "B",
+    "C"
+   ]
+  ],
+  [
+   61,
+   90,
+   [
+    "D",
+    "C"
+   ]
+  ],
+  [
+   91,
+   120,
+   []
+  ],
+  [
+   121,
+   150,
+   []
+  ],
+  [
+   151,
+   180,
+   []
+  ],
+  [
+   181,
+   200,
+   [
+    "D",
+    "C",
+    "B"
+   ]
+  ]
+ ],
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/f1-semReserva/lider — 200 registos (LSN 1-200)\nregistos.log final: 200 registos (LSN 1-200)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\n3ffa18b14b48 LSN 1-30  de facto [A, B, D]  catálogo [A, B, D]\nec897bcd7b2f LSN 31-60  de facto [A, B, C]  catálogo [A, B, C]\n43b574927bfd LSN 61-90  de facto [C, D]  catálogo [C, D]\n661d3b43c2fb LSN 91-120  de facto []  catálogo []\nce7387199f6c LSN 121-150  de facto []  catálogo []\ncea0a4f94510 LSN 151-180  de facto []  catálogo []\na7a7e571592b LSN 181-200  de facto [B, C, D]  catálogo [B, C, D]\ncópias com hash errado (não contam como cópias): 0\nchunks no catálogo: 7 — < R: 4 · = R: 3 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA           40992 B /     120000 B   34.16 %  rejeições QUOTA: 0\nB           53296 B /     120000 B   44.41 %  rejeições QUOTA: 0\nC           53296 B /     120000 B   44.41 %  rejeições QUOTA: 0\nD           53296 B /     120000 B   44.41 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 4.44 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 42 · textos procurados (> 8 caracteres): 201 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n"
+}

@@ -1,0 +1,36 @@
+{
+ "manifesto_antigo_v": "1",
+ "registos_aceites": 168,
+ "aberto_no_kill": [
+  120,
+  168
+ ],
+ "selados_sem_duravel_no_kill": [],
+ "recuperacao_s": 24.4,
+ "manifestos": [
+  "B;v1;autentica",
+  "A;v3;autentica",
+  "D;v3;autentica",
+  "C;v3;autentica"
+ ],
+ "escolhido": [
+  "v3;A;3 chunks"
+ ],
+ "recuperado": [
+  "1;119;119"
+ ],
+ "erros": [],
+ "removido": [],
+ "copias": [
+  0,
+  3,
+  0
+ ],
+ "proximo": "Registado com LSN 120",
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11e-var/lider-referencia — 168 registos (LSN 1-168)\nregistos.log final: 120 registos (LSN 1-120)\nem falta — nunca selados: 49 (LSN 120-168)\nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\na034de78090a LSN 1-20  de facto [A, B, D]  catálogo [A, B, D]\nf14fcf942856 LSN 21-69  de facto [A, C, D]  catálogo [A, C, D]\ncfb35d4fa7a3 LSN 70-119  de facto [B, C, D]  catálogo [B, C, D]\ncópias com hash errado (não contam como cópias): 0\nchunks no catálogo: 3 — < R: 0 · = R: 3 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA           32800 B /    8000000 B    0.41 %  rejeições QUOTA: 0\nB           32800 B /    8000000 B    0.41 %  rejeições QUOTA: 0\nC           57376 B /    8000000 B    0.72 %  rejeições QUOTA: 0\nD           61488 B /    8000000 B    0.77 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 0.17 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 38 · textos procurados (> 8 caracteres): 151 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n",
+ "perdidos": {
+  "nunca_selados": 49,
+  "selados_sem_duravel": 0,
+  "duraveis": 0
+ }
+}

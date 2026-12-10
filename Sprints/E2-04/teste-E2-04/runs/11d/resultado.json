@@ -1,0 +1,31 @@
+{
+ "chunks": 5,
+ "inicial": [
+  0,
+  5,
+  0
+ ],
+ "r2_s": 3.5,
+ "r2_copias": [
+  0,
+  5,
+  0
+ ],
+ "r4_s": 5.0,
+ "r4_copias": [
+  0,
+  5,
+  0
+ ],
+ "r3_s": 5.0,
+ "r3_copias": [
+  0,
+  5,
+  0
+ ],
+ "chunks_novos": 2,
+ "chunks_novos_em_E": 2,
+ "chunks_antigos_em_E": 0,
+ "ocupacao_estado": "**Réplicas** (R=3, DURAVEL com ≥ 2 ACK)\n• `A` VIVA — 0.31 MB / 7.63 MB — 5 chunks\n• `B` VIVA — 0.31 MB / 7.63 MB — 5 chunks\n• `C` VIVA — 0.33 MB / 7.63 MB — 5 chunks\n• `D` VIVA — 0.27 MB / 7.63 MB — 4 chunks\n• `E` VIVA — 0.11 MB / 9.54 MB — 2 chunks\n**Chunks**: 7 no catálogo — SELADO 0 · DURAVEL 7 · subreplicados 0\nCópias: < R 0 · = R 7 · > R 0 — reparações em curso 0 (última ronda: 0)\nManifesto: v6 — nas réplicas {A=6, B=6, C=6, D=6, E=6} · desafios por usar 49\nÚltimo LSN: 800",
+ "arquivocheck": "== 1. Durabilidade ==\nreferência: /home/claude/work3/teste/runs/11d/lider — 800 registos (LSN 1-800)\nregistos.log final: 800 registos (LSN 1-800)\nem falta — nunca selados: 0 \nem falta — selados sem DURAVEL: 0 \nem falta — DURÁVEIS (não deviam existir): 0 \n\n== 2. Replicação final (R=3) ==\n450e40005d78 LSN 1-120  de facto [B, C, D]  catálogo [B, C, D]\n81520b35fd30 LSN 121-240  de facto [A, C, D]  catálogo [A, C, D]\nb0c47d30b134 LSN 241-360  de facto [A, B, D]  catálogo [A, B, D]\n4e505de43cba LSN 361-480  de facto [A, B, C]  catálogo [A, B, C]\nbfed2b18a361 LSN 481-600  de facto [B, C, D]  catálogo [B, C, D]\nb0d9a44fa07e LSN 601-720  de facto [A, C, E]  catálogo [A, C, E]\n8d1a29c13fed LSN 721-800  de facto [A, B, E]  catálogo [A, B, E]\nchunks no catálogo: 7 — < R: 0 · = R: 7 · > R: 0 · catálogo ≠ réplicas: 0 · chunks nas réplicas fora do catálogo: 0\n\n== 3. Ocupação ==\nA          323664 B /    8000000 B    4.05 %  rejeições QUOTA: 0\nB          323664 B /    8000000 B    4.05 %  rejeições QUOTA: 0\nC          348240 B /    8000000 B    4.35 %  rejeições QUOTA: 0\nD          278592 B /    8000000 B    3.48 %  rejeições QUOTA: 0\nE          114720 B /   10000000 B    1.15 %  rejeições QUOTA: 0\ndesvio-padrão das percentagens: 1.17 pontos\n\n== 4. Reparações ==\n(sem falhas.txt)\n\n== 5. Zero-knowledge ==\nficheiros analisados: 67 · textos procurados (> 8 caracteres): 802 · ocorrências de texto em claro: 0\n\n== 6. Integridade ==\nnenhum evento INTEGRIDADE nem POSSE_FALHOU\n"
+}
